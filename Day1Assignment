@@ -1,0 +1,27 @@
+//String//
+let userName= "nikal"
+console.log(userName);
+console.log(typeof userName);
+
+//String//
+let Organization="Testlesf"
+console.log(Organization);
+console.log(typeof Organization);
+
+//Number//
+let contactNo=7845662970
+console.log(contactNo);
+console.log(typeof contactNo);
+
+//Boolean//
+let KnowAutomation=true
+console.log(KnowAutomation);
+console.log(typeof KnowAutomation);
+
+//Undefined//
+let usesPlaywright
+console.log(usesPlaywright);
+console.log(typeof usesPlaywright);
+
+let  organization
+console.log(typeof organization);
